@@ -1,0 +1,5 @@
+.Phoenixes
+
+Welcome to the phoenixes wiki!
+
+The default website for Phoenixes installation is hosted at https:/phxs.io
